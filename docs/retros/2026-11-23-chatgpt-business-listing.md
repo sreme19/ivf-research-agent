@@ -14,6 +14,8 @@ trial:
 
 1. Indian clinics can probably not claim a profile yet. OpenAI says local businesses can claim only US
    listings for now. Not yet confirmed for a clinic, because the claim page needs a sign-in.
+   **Changed by December 14, 2026:** the help article no longer says "only an existing U.S. listing." It now
+   says some listings outside the U.S. can be claimed. See "Re-check on December 14, 2026" below.
 2. A published profile cannot be taken down. OpenAI Support cannot delete, unpublish or hide it. The
    profile publishes itself when the identity check approves it.
 3. The listing belongs to Indira IVF, not to her. Proof of ownership uses the business phone, email or
@@ -97,6 +99,60 @@ Sources: `help.openai.com/en/articles/20001635-setting-up-your-business-on-chatg
 and the VentureBeat article were read only by the research agent. Do not confuse any of these with the
 separate ChatGPT Ads rules (`help.openai.com/en/articles/20001534`), which restrict health advertising.
 
+## Re-check on December 14, 2026
+
+The owner asked to re-check OpenAI's pages before going on. Five pages were read by a research agent. The
+help article's key passages were then read directly in the built-in browser.
+
+**What changed since November 23:**
+
+- **Local listings outside the U.S.** The help article (it showed "Updated: yesterday," so about
+  December 13, 2026) no longer says local stores "can currently claim only an existing U.S. listing." It
+  now says, read directly: "Outside the U.S., some listings can be claimed using the business phone number
+  or website domain. Select your location to see which options are available. If Business Hub offers the
+  option to create your business, select it and follow the prompts." India is still not named. Whether a
+  clinic counts as a "local store" is still not said.
+- **Online businesses outside the U.S.** The announcement carries an "Update on November 19, 2026":
+  ecommerce and online service businesses outside the U.S. can now claim and publish agents. This does not
+  describe a clinic.
+- **Share link.** An "Update on December 7, 2026" adds a direct link to a business agent. Not relevant
+  while step 5 keeps the agent off.
+- **More ways to prove ownership.** Phone codes now come by SMS, WhatsApp or an automated call, and the
+  methods "vary by country or region." The website method now also takes an HTML meta tag, an HTML file
+  or Cloudflare, besides the DNS record.
+- **Persona deadline.** "If your agent publishes automatically before Persona verification, complete
+  verification within 30 days." An agent with "Publish automatically" on goes live three days after it is
+  ready. The agent is off under step 5, so this applies only if that changes.
+
+**Unchanged:**
+
+- Read directly: "Only unpublished draft profiles can be deleted. OpenAI Support is unable to delete,
+  unpublish, or hide a published profile." Step 6 is still the one step that cannot be undone.
+- No page names healthcare, doctors or clinics as allowed or excluded. The Businesses in ChatGPT policy
+  (`openai.com/policies/businesses-in-chatgpt/`, updated November 10, 2026, first read today) says OpenAI
+  "may also hold off on allowing businesses in other categories ... until we have the safeguards needed."
+- No price is stated. The help article says no Ads account or Enterprise agreement is needed to claim.
+- No description character limit is stated. The 300-character limit from the reel is still unverified.
+
+**What the newly read policy adds for step 4.** A profile must "truthfully represent the business." It
+must not make "false or misleading claims about prices, availability, qualifications, or likely results,"
+or use "fabricated reviews or endorsements, unsupported guarantees." This is looser than the NMC rules
+below. Draft to NMC, and OpenAI's rules are met too. Also: "Profiles may also include information from
+other sources," so a claimed profile may still show material that the business did not write, such as
+the testimonials ChatGPT quotes today.
+
+**Third-party sources.** Indian agency blogs disagree. Some still say only U.S. local listings can be
+claimed. One reports that India appeared in Persona's list of ID countries, a single unconfirmed report.
+None of them outranks the help article, and none was relied on.
+
+**What this means for the plan.** Step 2 is now more likely to show an option for an Indian clinic, but
+only her sign-in will settle it. Steps 3 to 6 are unchanged. The chain's ownership and the NMC bar on
+promoting the employer were never about OpenAI's rules, and they still decide who should claim.
+
+Sources read by the agent: the help article (`help.openai.com/en/articles/20001635`), the Business Agents
+Policy, the Businesses in ChatGPT policy, `openai.com/business/businesses-in-chatgpt/` and the announcement
+(`openai.com/index/introducing-businesses-chatgpt/`). Read directly: the help article only.
+
 ## NMC rules that apply
 
 From the checklist built on October 19, 2026 for the audit of her LinkedIn posts. That checklist summarizes
@@ -138,11 +194,13 @@ rules are copied here:
 ## Open items for tomorrow
 
 1. **Step 2 is Dr. Mekhala's.** It needs her own ChatGPT sign-in. It is blocked until she does it.
-2. **Indian eligibility** stays unconfirmed until step 2.
+2. **Indian eligibility** stays unconfirmed until step 2. Since December 13, 2026 the help article allows
+   some local listings outside the U.S. to be claimed, so step 2 is more likely to show an option.
 3. **Registration number** is needed for step 4, and her Indira IVF page does not show it. Ask her.
 4. **Whether the chain has already claimed a profile** is unknown. Step 2 shows it.
 5. **Rule proposal, waiting on the owner:** add the Chrome-profile rule above to this repo's `CLAUDE.md`, so
-   every account sees it. `CLAUDE.md` says a session must not write a rule there unasked.
+   every account sees it. `CLAUDE.md` says a session must not write a rule there unasked. **Closed:** added
+   to `CLAUDE.md` in commit `3171335`.
 
 ## What went wrong, and what caught it
 
