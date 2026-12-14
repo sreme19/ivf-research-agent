@@ -201,6 +201,19 @@ rules are copied here:
 5. **Rule proposal, waiting on the owner:** add the Chrome-profile rule above to this repo's `CLAUDE.md`, so
    every account sees it. `CLAUDE.md` says a session must not write a rule there unasked. **Closed:** added
    to `CLAUDE.md` in commit `3171335`.
+6. **Next task, approved by the owner on December 14, 2026 and not started:** write Dr. Mekhala a one-page
+   guide for step 2. The owner will pick it up in another conversation. The guide should cover:
+   - where to sign in (`chatgpt.com/business-hub`, with her own ChatGPT account) and how to search for the
+     Rajajinagar center;
+   - what to write down: whether a listing exists, whether it is already claimed (a blue check), which
+     ownership checks it offers (phone, email, website), and whether it offers to create a business;
+   - where to stop: at the draft. Do not start the Persona identity check. Do not publish. A published
+     profile cannot be removed;
+   - what to send back, so steps 3 and 4 can go on, and her NMC registration number (item 3).
+   Write it in plain language for a doctor, not a developer. Re-read the help article before writing.
+   OpenAI's pages changed three times in the first five weeks (November 19, December 7, and the help
+   article about December 13). Run the house prose checker on the guide before it goes
+   to her.
 
 ## What went wrong, and what caught it
 
